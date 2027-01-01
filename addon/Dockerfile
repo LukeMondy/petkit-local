@@ -127,4 +127,4 @@ ENV PYTHONPATH=/opt/petkit-local \
     PYTHONUNBUFFERED=1
 
 # Self-configures from /data/options.json + the Supervisor MQTT service.
-CMD ["python3", "-m", "petkit_local.main", "--ha-addon"]
+CMD ["env", "TZ=UTC", "python3", "-m", "petkit_local.main", "--ha-addon"]
